@@ -1,1 +1,4 @@
-Welcome to the opr wiki!
+See opr-readme.txt 
+
+Thank you,
+J.B. White
